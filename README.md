@@ -29,9 +29,10 @@ Lift only reads. It never changes anything in the services you connect.
 ### Claude Code
 
 ```
-/plugin marketplace add brideo/lift-plugin
-/plugin install lift@lift
+/plugin install lift --marketplace brideo/lift-plugin
 ```
+
+On Claude Code older than 2.1.275, add the marketplace first: `/plugin marketplace add brideo/lift-plugin`, then `/plugin install lift@lift`.
 
 Then type `/mcp`, choose **lift**, sign in with your Lift account, and type `/lift:onboard`.
 

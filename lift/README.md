@@ -2,6 +2,16 @@
 
 AI agents that run your online store, in Claude. Connect your Lift account and Claude can read the tools your store runs on with your own access, read-only.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install lift --marketplace brideo/lift-plugin
+```
+
+In Claude Desktop, Cowork or claude.ai, add the marketplace `brideo/lift-plugin` under **Customize › Plugins** and install **Lift**.
+
 ## Skills
 
 | Command | What it does |
