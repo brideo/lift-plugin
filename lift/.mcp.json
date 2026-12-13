@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lift": {
+      "type": "http",
+      "url": "https://lift-dev.upturnstudio.com.au/mcp"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "lift",
+  "version": "1.0.0",
+  "displayName": "Lift",
+  "description": "AI agents that run your online store. Connects your Lift account to Claude so Claude can read the tools your store runs on (code, hosting, errors, payments, accounts, docs and your website builder) with your own access, read-only. Get set up with /lift:onboard, get a daily brief on the store with /lift:daily-brief, and ask anything about it with /lift:ask-lift.",
+  "author": {
+    "name": "Nathan McBride",
+    "url": "https://lift-dev.upturnstudio.com.au"
+  },
+  "homepage": "https://lift-dev.upturnstudio.com.au",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/brideo/lift-plugin",
+  "keywords": [
+    "ecommerce",
+    "online-store",
+    "operations",
+    "monitoring",
+    "payments",
+    "reporting",
+    "lift"
+  ]
+}

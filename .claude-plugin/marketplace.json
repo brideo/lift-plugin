@@ -1,0 +1,16 @@
+{
+  "name": "lift",
+  "description": "Lift for Claude: the connector and skills for running your online store with Lift.",
+  "owner": {
+    "name": "Nathan McBride",
+    "url": "https://lift-dev.upturnstudio.com.au"
+  },
+  "plugins": [
+    {
+      "name": "lift",
+      "source": "./lift",
+      "description": "Connect Lift to Claude: guided setup, a daily brief on your store, and answers from the tools your store runs on.",
+      "category": "productivity"
+    }
+  ]
+}
